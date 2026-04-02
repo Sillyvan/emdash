@@ -10,7 +10,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import type { AstroConfig } from "astro";
-import type { Plugin } from "vite";
+import type { Plugin } from "vite-plus";
 
 import type { EmDashConfig, PluginDescriptor } from "./runtime.js";
 import {

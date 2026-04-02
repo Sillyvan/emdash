@@ -15,9 +15,9 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsdown src/index.ts --format esm --dts --clean",
-    "dev": "tsdown src/index.ts --format esm --dts --watch",
-    "test": "vitest",
+    "build": "vp pack src/index.ts --format esm --dts --clean",
+    "dev": "vp pack src/index.ts --format esm --dts --watch",
+    "test": "vp test",
     "prepublishOnly": "node --run build",
     "check": "publint && attw --pack --ignore-rules=cjs-resolves-to-esm",
     "typecheck": "tsgo --noEmit"
@@ -29,9 +29,9 @@
   "devDependencies": {
     "@arethetypeswrong/cli": "catalog:",
     "publint": "catalog:",
-    "tsdown": "catalog:",
     "typescript": "catalog:",
-    "vitest": "catalog:"
+    "vitest": "catalog:",
+    "vite-plus": "catalog:"
   },
   "repository": {
     "type": "git",

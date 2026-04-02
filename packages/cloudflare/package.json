@@ -63,9 +63,9 @@
     }
   },
   "scripts": {
-    "build": "tsdown",
-    "dev": "tsdown --watch",
-    "test": "vitest run",
+    "build": "vp pack",
+    "dev": "vp pack --watch",
+    "test": "vp test run",
     "prepublishOnly": "node --run build",
     "check": "publint && attw --pack --ignore-rules=cjs-resolves-to-esm --ignore-rules=no-resolution",
     "typecheck": "tsgo --noEmit"
@@ -85,9 +85,9 @@
     "@arethetypeswrong/cli": "catalog:",
     "@cloudflare/workers-types": "catalog:",
     "publint": "catalog:",
-    "tsdown": "catalog:",
     "typescript": "catalog:",
-    "vitest": "catalog:"
+    "vitest": "catalog:",
+    "vite-plus": "catalog:"
   },
   "repository": {
     "type": "git",

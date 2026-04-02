@@ -29,10 +29,10 @@
 		}
 	},
 	"scripts": {
-		"build": "tsdown",
-		"dev": "tsdown --watch",
+		"build": "vp pack",
+		"dev": "vp pack --watch",
 		"check": "publint && attw --pack --ignore-rules=cjs-resolves-to-esm --ignore-rules=no-resolution",
-		"test": "vitest",
+		"test": "vp test",
 		"typecheck": "tsgo --noEmit"
 	},
 	"dependencies": {
@@ -43,9 +43,9 @@
 		"@arethetypeswrong/cli": "catalog:",
 		"astro": "catalog:",
 		"publint": "catalog:",
-		"tsdown": "catalog:",
 		"typescript": "catalog:",
-		"vitest": "catalog:"
+		"vitest": "catalog:",
+		"vite-plus": "catalog:"
 	},
 	"peerDependencies": {
 		"astro": ">=6.0.0-beta.0"

@@ -158,7 +158,7 @@ export const bundleCommand = defineCommand({
 		consola.start("Extracting plugin manifest...");
 
 		// Build the main entry first so we can import it
-		const { build } = await import("tsdown");
+		const { build } = await import("vite-plus/pack");
 		const tmpDir = join(pluginDir, ".emdash-bundle-tmp");
 
 		try {

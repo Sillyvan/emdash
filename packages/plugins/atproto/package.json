@@ -27,10 +27,11 @@
 		"emdash": "workspace:*"
 	},
 	"devDependencies": {
-		"vitest": "catalog:"
+		"vitest": "catalog:",
+		"vite-plus": "catalog:"
 	},
 	"scripts": {
-		"test": "vitest run",
+		"test": "vp test run",
 		"typecheck": "tsgo --noEmit"
 	},
 	"repository": {

@@ -144,13 +144,13 @@
     "#types": "./src/astro/types.js"
   },
   "scripts": {
-    "build": "tsdown",
-    "dev": "tsdown --watch",
+    "build": "vp pack",
+    "dev": "vp pack --watch",
     "prepublishOnly": "node --run build",
     "typecheck": "tsgo --noEmit",
     "check": "publint && attw --pack --ignore-rules=cjs-resolves-to-esm --ignore-rules=no-resolution --ignore-rules=internal-resolution-error",
-    "test": "vitest",
-    "test:smoke": "vitest run --config vitest.smoke.config.ts"
+    "test": "vp test",
+    "test:smoke": "vp test run --config vitest.smoke.config.ts"
   },
   "dependencies": {
     "@emdash-cms/admin": "workspace:*",
@@ -185,11 +185,12 @@
     "mime": "^4.1.0",
     "modern-tar": "^0.7.5",
     "picocolors": "^1.1.1",
-    "sanitize-html": "^2.17.1",
-    "sax": "^1.4.1",
-    "ulidx": "^2.4.1",
-    "upng-js": "^2.1.0",
-    "zod": "^4.3.5"
+		"sanitize-html": "^2.17.1",
+		"sax": "^1.4.1",
+		"ulidx": "^2.4.1",
+		"upng-js": "^2.1.0",
+		"vite-plus": "catalog:",
+		"zod": "^4.3.5"
   },
   "optionalDependencies": {
     "@libsql/kysely-libsql": "^0.4.0",
@@ -213,12 +214,11 @@
     "@types/sax": "^1.2.7",
     "@vitest/ui": "^4.0.17",
     "publint": "catalog:",
-    "tsdown": "catalog:",
     "typescript": "catalog:",
-    "vite": "^6.0.0",
-    "vitest": "catalog:",
-    "zod-openapi": "^5.4.6"
-  },
+    "vite": "catalog:",
+		"vitest": "catalog:",
+		"zod-openapi": "^5.4.6"
+	},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/emdash-cms/emdash.git",
