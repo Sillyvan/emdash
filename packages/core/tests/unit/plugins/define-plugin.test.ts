@@ -9,7 +9,7 @@
  * - Default value handling
  */
 
-import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect, vi } from "vite-plus/test";
 
 import { definePlugin } from "../../../src/plugins/define-plugin.js";
 

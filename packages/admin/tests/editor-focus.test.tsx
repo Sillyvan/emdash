@@ -3,7 +3,7 @@ import Focus from "@tiptap/extension-focus";
 import { useEditor, EditorContent } from "@tiptap/react";
 import StarterKit from "@tiptap/starter-kit";
 import * as React from "react";
-import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect, vi } from "vite-plus/test";
 
 // Test wrapper to render editor with Focus extension
 function TestEditor({ spotlightMode = false }: { spotlightMode?: boolean }) {

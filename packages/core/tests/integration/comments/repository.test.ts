@@ -1,5 +1,5 @@
 import type { Kysely } from "kysely";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it } from "vite-plus/test";
 
 import { CommentRepository, type Comment } from "../../../src/database/repositories/comment.js";
 import type { Database } from "../../../src/database/types.js";

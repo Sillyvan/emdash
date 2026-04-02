@@ -8,7 +8,7 @@
  * work identically across dialects.
  */
 
-import { it, expect, beforeEach, afterEach } from "vitest";
+import { it, expect, beforeEach, afterEach } from "vite-plus/test";
 
 import { runMigrations, getMigrationStatus } from "../../../src/database/migrations/runner.js";
 import { ContentRepository } from "../../../src/database/repositories/content.js";

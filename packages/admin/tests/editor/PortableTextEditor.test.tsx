@@ -8,7 +8,7 @@
 
 import type { Editor } from "@tiptap/react";
 import * as React from "react";
-import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect, vi } from "vite-plus/test";
 import { render } from "vitest-browser-react";
 
 import type { PluginBlockDef } from "../../src/components/PortableTextEditor";

@@ -9,7 +9,7 @@
  * - Error handling and error policies
  */
 
-import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect, vi } from "vite-plus/test";
 
 import { HookPipeline, createHookPipeline } from "../../../src/plugins/hooks.js";
 import type { ResolvedPlugin, ResolvedHook } from "../../../src/plugins/types.js";

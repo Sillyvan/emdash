@@ -1,7 +1,7 @@
 import { unlinkSync } from "node:fs";
 
 import type { Kysely } from "kysely";
-import { describe, it, expect, afterEach } from "vitest";
+import { describe, it, expect, afterEach } from "vite-plus/test";
 
 import { createDatabase, EmDashDatabaseError } from "../../src/database/connection.js";
 import type { Database } from "../../src/database/types.js";

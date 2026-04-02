@@ -16,7 +16,7 @@ import { readFile, readdir } from "node:fs/promises";
 import { resolve, join } from "node:path";
 
 import Database from "better-sqlite3";
-import { describe, it, expect, beforeAll, beforeEach } from "vitest";
+import { describe, it, expect, beforeAll, beforeEach } from "vite-plus/test";
 
 // Polyfill crypto.subtle.timingSafeEqual (Workers API not in Node)
 const subtle = crypto.subtle as unknown as Record<string, unknown>;

@@ -7,7 +7,7 @@
  * - HTML rendering of script and raw HTML fragments
  */
 
-import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vite-plus/test";
 
 import { resolveFragments, renderFragments } from "../../../src/page/fragments.js";
 import type { PageFragmentContribution } from "../../../src/plugins/types.js";

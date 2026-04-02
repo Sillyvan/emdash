@@ -14,7 +14,7 @@
 import { Editor } from "@tiptap/core";
 import Typography from "@tiptap/extension-typography";
 import StarterKit from "@tiptap/starter-kit";
-import { describe, it, expect, beforeEach, afterEach } from "vitest";
+import { describe, it, expect, beforeEach, afterEach } from "vite-plus/test";
 
 describe("Editor Input Rules", () => {
 	let editor: Editor;

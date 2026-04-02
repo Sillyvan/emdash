@@ -13,7 +13,7 @@
  * - Error when no price is configured
  */
 
-import { describe, it, expect, vi, beforeEach } from "vitest";
+import { describe, it, expect, vi, beforeEach } from "vite-plus/test";
 
 import type { X402Config, X402Enforcer } from "../src/types.js";
 

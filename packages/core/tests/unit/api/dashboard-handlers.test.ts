@@ -1,5 +1,5 @@
 import type { Kysely } from "kysely";
-import { describe, it, expect, afterEach } from "vitest";
+import { describe, it, expect, afterEach } from "vite-plus/test";
 
 import { handleDashboardStats } from "../../../src/api/handlers/dashboard.js";
 import { ContentRepository } from "../../../src/database/repositories/content.js";

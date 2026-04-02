@@ -7,7 +7,7 @@
  * - validateExternalUrl blocking internal targets
  */
 
-import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vite-plus/test";
 
 import {
 	validateExternalUrl,

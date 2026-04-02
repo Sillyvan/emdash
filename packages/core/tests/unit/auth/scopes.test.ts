@@ -5,7 +5,7 @@
  * to enforce token scope restrictions.
  */
 
-import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vite-plus/test";
 
 import { requireScope } from "../../../src/auth/scopes.js";
 

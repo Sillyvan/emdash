@@ -10,8 +10,8 @@
  */
 
 import type { Editor } from "@tiptap/react";
-import { userEvent } from "@vitest/browser/context";
-import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect, vi } from "vite-plus/test";
+import { userEvent } from "vite-plus/test/browser";
 import { render } from "vitest-browser-react";
 
 import type { PortableTextEditorProps } from "../../src/components/PortableTextEditor";

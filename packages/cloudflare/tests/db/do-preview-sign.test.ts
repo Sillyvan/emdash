@@ -1,4 +1,4 @@
-import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vite-plus/test";
 
 import { signPreviewUrl, verifyPreviewSignature } from "../../src/db/do-preview-sign.js";
 

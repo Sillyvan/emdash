@@ -11,7 +11,7 @@
  * "theme_color" field with widget "color:picker" on the posts collection.
  */
 
-import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { afterAll, beforeAll, describe, expect, it } from "vite-plus/test";
 
 import type { TestServerContext } from "../server.js";
 import { assertNodeVersion, createTestServer } from "../server.js";

@@ -1,5 +1,5 @@
 import * as React from "react";
-import { describe, it, expect, beforeEach } from "vitest";
+import { describe, it, expect, beforeEach } from "vite-plus/test";
 import { render } from "vitest-browser-react";
 
 import { ThemeProvider } from "../../src/components/ThemeProvider";

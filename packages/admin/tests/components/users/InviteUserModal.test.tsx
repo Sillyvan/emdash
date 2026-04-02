@@ -1,6 +1,6 @@
-import { userEvent } from "@vitest/browser/context";
 import * as React from "react";
-import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect, vi } from "vite-plus/test";
+import { userEvent } from "vite-plus/test/browser";
 import { render } from "vitest-browser-react";
 
 import { InviteUserModal } from "../../../src/components/users/InviteUserModal";

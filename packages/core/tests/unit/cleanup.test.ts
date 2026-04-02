@@ -12,7 +12,7 @@
 
 import type { Kysely } from "kysely";
 import { ulid } from "ulidx";
-import { describe, it, expect, beforeEach, afterEach, vi } from "vitest";
+import { describe, it, expect, beforeEach, afterEach, vi } from "vite-plus/test";
 
 import { MediaRepository } from "../../src/database/repositories/media.js";
 import { RevisionRepository } from "../../src/database/repositories/revision.js";

@@ -1,4 +1,4 @@
-import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vite-plus/test";
 
 import { DEFAULT_CATEGORIES, buildTaxonomy } from "../src/categories.js";
 import type { Category } from "../src/categories.js";

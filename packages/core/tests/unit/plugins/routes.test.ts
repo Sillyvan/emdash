@@ -8,7 +8,7 @@
  * - Route registry management
  */
 
-import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect, vi } from "vite-plus/test";
 import { z } from "zod";
 
 import type { PluginContextFactoryOptions } from "../../../src/plugins/context.js";

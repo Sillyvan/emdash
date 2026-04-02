@@ -4,7 +4,7 @@
 
 import { Readable } from "node:stream";
 
-import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vite-plus/test";
 
 import { parseWxr } from "../../../src/cli/wxr/parser.js";
 

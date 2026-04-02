@@ -6,7 +6,7 @@
  *
  */
 
-import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect, vi } from "vite-plus/test";
 
 import type { PluginDescriptor } from "../../../src/astro/integration/runtime.js";
 import { adaptSandboxEntry } from "../../../src/plugins/adapt-sandbox-entry.js";

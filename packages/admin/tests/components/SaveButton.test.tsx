@@ -1,5 +1,5 @@
 import * as React from "react";
-import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vite-plus/test";
 import { render } from "vitest-browser-react";
 
 import { SaveButton } from "../../src/components/SaveButton";

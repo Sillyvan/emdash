@@ -6,7 +6,7 @@
  * bugs in the initial implementation.
  */
 
-import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vite-plus/test";
 
 import {
 	_prosemirrorToPortableText as prosemirrorToPortableText,

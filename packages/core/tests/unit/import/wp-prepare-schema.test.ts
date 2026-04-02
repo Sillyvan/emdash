@@ -5,7 +5,7 @@
  * but all producers (analyzer, admin UI) send an array of ImportFieldDef.
  */
 
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "vite-plus/test";
 
 import { wpPrepareBody } from "../../../src/api/schemas/import.js";
 

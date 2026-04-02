@@ -1,6 +1,6 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import * as React from "react";
-import { describe, it, expect, vi, beforeEach } from "vitest";
+import { describe, it, expect, vi, beforeEach } from "vite-plus/test";
 import { render } from "vitest-browser-react";
 
 import { MediaPickerModal } from "../../src/components/MediaPickerModal";
@@ -9,7 +9,7 @@ import { MediaPickerModal } from "../../src/components/MediaPickerModal";
 // Constants
 // ---------------------------------------------------------------------------
 
-const UPLOAD_BUTTON_REGEX = /Upload/;
+const UPLOAD_BUTTON_REGEX = /^Upload$/;
 
 vi.mock("../../src/lib/api", async () => {
 	const actual = await vi.importActual("../../src/lib/api");

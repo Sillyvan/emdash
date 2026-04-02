@@ -1,5 +1,5 @@
 import type { Kysely } from "kysely";
-import { describe, it, expect, beforeEach, afterEach } from "vitest";
+import { describe, it, expect, beforeEach, afterEach } from "vite-plus/test";
 
 import { createDatabase } from "../../src/database/connection.js";
 import { runMigrations, getMigrationStatus } from "../../src/database/migrations/runner.js";

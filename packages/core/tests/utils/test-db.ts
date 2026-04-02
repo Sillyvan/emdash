@@ -1,7 +1,7 @@
 import Database from "better-sqlite3";
 import { Kysely, PostgresDialect, SqliteDialect } from "kysely";
 import { Pool } from "pg";
-import { describe } from "vitest";
+import { describe } from "vite-plus/test";
 
 import { runMigrations } from "../../src/database/migrations/runner.js";
 import type { Database as DatabaseSchema } from "../../src/database/types.js";

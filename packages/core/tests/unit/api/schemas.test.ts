@@ -1,4 +1,4 @@
-import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vite-plus/test";
 
 import { contentUpdateBody, httpUrl } from "../../../src/api/schemas/index.js";
 

@@ -6,7 +6,7 @@
  *
  */
 
-import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect, vi } from "vite-plus/test";
 
 import type { PluginDescriptor } from "../../../src/astro/integration/runtime.js";
 import { generatePluginsModule } from "../../../src/astro/integration/virtual-modules.js";

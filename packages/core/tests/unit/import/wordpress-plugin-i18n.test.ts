@@ -5,7 +5,7 @@
  * surface i18n detection from the EmDash Exporter plugin's API responses.
  */
 
-import { describe, it, expect, vi, beforeEach } from "vitest";
+import { describe, it, expect, vi, beforeEach } from "vite-plus/test";
 
 import { wordpressPluginSource } from "../../../src/import/sources/wordpress-plugin.js";
 

@@ -8,7 +8,7 @@
  * Runs by default. Requires built artifacts (auto-builds if missing).
  */
 
-import { describe, it, expect, beforeAll, afterAll } from "vitest";
+import { describe, it, expect, beforeAll, afterAll } from "vite-plus/test";
 
 import { EmDashClient, EmDashApiError } from "../../../src/client/index.js";
 import type { TestServerContext } from "../server.js";

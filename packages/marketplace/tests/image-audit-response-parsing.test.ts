@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "vite-plus/test";
 
 import type { ImageInput } from "../src/audit/image-types.js";
 import { createWorkersAIImageAuditor } from "../src/audit/image-workers-ai.js";

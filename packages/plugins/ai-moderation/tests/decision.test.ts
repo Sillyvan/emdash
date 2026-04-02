@@ -1,5 +1,5 @@
 import type { CollectionCommentSettings } from "emdash";
-import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vite-plus/test";
 
 import type { Category } from "../src/categories.js";
 import { computeDecision } from "../src/decision.js";

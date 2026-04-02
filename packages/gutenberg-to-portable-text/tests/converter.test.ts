@@ -2,7 +2,7 @@
  * Tests for the main Gutenberg to Portable Text converter
  */
 
-import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vite-plus/test";
 
 import { gutenbergToPortableText, htmlToPortableText, parseGutenbergBlocks } from "../src/index.js";
 import type { PortableTextTextBlock, PortableTextImageBlock } from "../src/types.js";

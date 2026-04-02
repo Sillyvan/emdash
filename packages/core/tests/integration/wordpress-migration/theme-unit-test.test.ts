@@ -13,7 +13,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 
 import { gutenbergToPortableText } from "@emdash-cms/gutenberg-to-portable-text";
-import { describe, it, expect, beforeAll } from "vitest";
+import { describe, it, expect, beforeAll } from "vite-plus/test";
 
 import { parseWxr } from "../../../src/cli/wxr/parser.js";
 

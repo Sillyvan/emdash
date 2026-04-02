@@ -6,7 +6,7 @@
  * are contractual — changing them breaks MCP client compatibility.
  */
 
-import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vite-plus/test";
 
 import { GET as getAuthorizationServer } from "../../../src/astro/routes/api/well-known/oauth-authorization-server.js";
 // We import the GET handlers directly — they're plain functions that take

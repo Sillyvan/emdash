@@ -8,7 +8,7 @@
  * - Null normalization for optional fields
  */
 
-import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vite-plus/test";
 
 import { createPublicPageContext } from "../../../src/page/context.js";
 

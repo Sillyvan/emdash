@@ -6,7 +6,7 @@
  * must be stripped to prevent credential leakage to untrusted hosts.
  */
 
-import { describe, it, expect, vi, afterEach } from "vitest";
+import { describe, it, expect, vi, afterEach } from "vite-plus/test";
 
 import { createHttpAccess, createUnrestrictedHttpAccess } from "../../../src/plugins/context.js";
 

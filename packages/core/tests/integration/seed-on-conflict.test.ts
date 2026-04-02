@@ -6,7 +6,7 @@
  */
 
 import type { Kysely } from "kysely";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it } from "vite-plus/test";
 
 import type { Database } from "../../src/database/types.js";
 import { applySeed } from "../../src/seed/apply.js";

@@ -7,7 +7,7 @@
  * - FieldWidgetConfig type correctness
  */
 
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "vite-plus/test";
 
 import { pluginManifestSchema } from "../../../src/plugins/manifest-schema.js";
 

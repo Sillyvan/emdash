@@ -1,4 +1,4 @@
-import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vite-plus/test";
 
 import { getPreviewUrl, buildPreviewUrl } from "../../../src/preview/urls.js";
 

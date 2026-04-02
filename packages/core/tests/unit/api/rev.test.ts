@@ -2,7 +2,7 @@
  * Unit tests for _rev token generation and validation.
  */
 
-import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vite-plus/test";
 
 import { encodeRev, decodeRev, validateRev } from "../../../src/api/rev.js";
 import type { ContentItem } from "../../../src/database/repositories/types.js";

@@ -1,4 +1,4 @@
-import { describe, it, expect, beforeEach } from "vitest";
+import { describe, it, expect, beforeEach } from "vite-plus/test";
 
 import type { PortableTextBlock, FieldSchema } from "../../../src/client/portable-text.js";
 import {
